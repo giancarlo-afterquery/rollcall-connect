@@ -38,7 +38,7 @@
 </main>
 <script>
   // The Google sign-in client for the Roll Call project (aq-roll-call). A client id is public by design.
-  const CLIENT_ID = "PASTE_CLIENT_ID.apps.googleusercontent.com";
+  const CLIENT_ID = "639168362620-j1avif3qetg1v7u340qcvqnco5cs27c4.apps.googleusercontent.com";
   // Who reads the calendars: the accounts that run Roll Call's sweep.
   const READERS = [
     { email: "rudra@afterquery.com", name: "Rudra" },
@@ -84,7 +84,7 @@
   }
 
   window.addEventListener("load", () => {
-    if (CLIENT_ID.startsWith("PASTE_")) {
+    if (!CLIENT_ID || CLIENT_ID.startsWith("PASTE_")) {
       say("This page isn't set up yet: it has no Google sign-in client.", "err");
       return;
     }
